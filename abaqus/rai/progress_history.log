@@ -25234,3 +25234,9 @@ Snapshot: 2026-12-24 10:54:59   host: ICON-CHUN-M1   solver procs: 16   CPU load
   status : QUEUED
 
 ----------
+Snapshot: 2026-12-24 11:25:16   host: ICON-CHUN-M1   solver procs: 16   CPU load: 2%
+
+[h396-joscr-ref2001-Dhole-standard-bias-disp18]
+  status : QUEUED
+
+----------
